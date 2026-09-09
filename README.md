@@ -29,9 +29,9 @@ The common thread is simple: take data that is difficult to use, make it clearer
 
 ### 🌐 Open source
 
-I have also contributed to [WorldMonitor](https://github.com/koala73/worldmonitor), an open-source intelligence dashboard. My work there has included the Resilience dimension, country-level scoring, a map-based deep-dive view, and security hardening across the gateway and frontend.
+I contributed to [WorldMonitor](https://github.com/koala73/worldmonitor), an open-source intelligence dashboard. My work there has included the Resilience dimension, country-level scoring, a map-based deep-dive view, and security hardening across the gateway and frontend.
 
-I contribute to [xybrid](https://github.com/xybrid-ai/xybrid), an open-source Rust toolkit for running LLMs and other models locally. I have been helping with the native runtime and the Swift, Kotlin, Flutter, and Unity edges around it.
+I have also contribute to [xybrid](https://github.com/xybrid-ai/xybrid), an open-source Rust toolkit for running LLMs and other models locally. I have been helping with the native runtime and the Swift, Kotlin, Flutter, and Unity edges around it.
 
 ---
 

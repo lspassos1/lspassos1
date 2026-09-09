@@ -2,9 +2,9 @@
 
 # Lucas Passos
 
-### application security · OSINT & intelligence dashboards · geospatial data viz
+### application security · public-data maps · OSINT · on-device AI
 
-[Mapa da Violência Brasil](https://mapa-da-violencia-brasil.vercel.app) · [GitHub](https://github.com/lspassos1)
+[Mapa do Crime Portugal](https://github.com/lspassos1/mapa-do-crime-portugal) · [Mapa da Violência Brasil](https://mapa-da-violencia-brasil.vercel.app) · [xybrid](https://github.com/xybrid-ai/xybrid)
 
 </div>
 
@@ -12,36 +12,38 @@
 
 ### 👋 Overview
 
-I build data-heavy products end to end — from typed RPC backends and statistical scoring to map-based frontends — with a strong focus on **application security** and on turning **messy public data into trustworthy intelligence**.
+I like building practical things around public data, maps, and software security. My recent work has been split between two projects: making crime data easier to explore without hiding its limitations, and contributing to an open-source toolkit for running AI on devices.
 
-Most of my recent work lives at the intersection of **OSINT, geospatial visualization, and security hardening**: near-real-time dashboards that aggregate noisy sources (news, official datasets, third-party APIs) and present them **honestly** — always separating verified *signal* from unverified *indication*.
+The common thread is simple: take data that is difficult to use, make it clearer, and be honest about what it can — and cannot — say.
 
 ---
 
 ### 🧭 Specialties
 
-- **Application security & hardening** — SSRF/XSS mitigation, CSP / COOP-COEP, request-spoofing defenses, sandbox isolation by nonce, dependency & CVE patching.
-- **Full-stack feature delivery** — Protocol Buffers + typed RPC services, statistical scoring, reusable widgets, maps, and the test suites around them.
-- **Geospatial & data viz** — MapLibre GL / deck.gl, choropleth layers, near-real-time georeferenced data.
-- **OSINT & intelligence pipelines** — multi-source ingestion, keyword-first + LLM classification, deterministic deduplication, source-credibility framing.
+- **Application security** — hardening web applications, APIs, and data pipelines.
+- **Full-stack development** — TypeScript, Rust, data processing, and the interfaces around them.
+- **Maps and data visualization** — MapLibre, geospatial data, and interactive ways to inspect a dataset.
+- **Public-data and OSINT workflows** — bringing different sources together while keeping their provenance visible.
 
 ---
 
 ### 🌐 Open source
 
-**Core contributor to [koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — the open-source real-time global intelligence dashboard (AGPL-3.0). I shipped the **"Resilience" intelligence dimension end to end**: proto service + stub handlers, country dimension scorers and shared statistical utilities, score/ranking RPC handlers with premium gating, a reusable deep-dive widget with a **choropleth map layer**, and dedicated scorer/ranking test suites. I also contributed extensive **security hardening** across the gateway, sidecar and widget layers (private-target fetch blocking, header-spoofing fixes, sandbox nonce gating, CSP headers, base-image CVE patches).
+I contribute to [xybrid](https://github.com/xybrid-ai/xybrid), an open-source Rust toolkit for running LLMs and other models locally. I have been helping with the native runtime and the Swift, Kotlin, Flutter, and Unity edges around it.
 
 ---
 
-### 📌 Featured project
+### 📌 Current work
 
-**[Mapa da Violência Brasil](https://github.com/lspassos1/mapa-da-violencia-brasil)** — a near-real-time **gun-violence radar** for Brazil: live georeferenced shootings (Fogo Cruzado) + a national **OSINT news layer** (keyword-first + dictionary geocoding, no LLM where avoidable) + an **anomaly radar** that flags where official statistics may be unreliable. Built with Next.js · TypeScript · MapLibre · Supabase. AGPL-3.0.
+**[Mapa do Crime Portugal](https://github.com/lspassos1/mapa-do-crime-portugal)** — a map of recorded crime by municipality, built from official INE/DGPJ data. It focuses on domestic violence and makes an important distinction explicit: recorded crime is not the same thing as all crime. Next.js · TypeScript · MapLibre. AGPL-3.0.
+
+**[Mapa da Violência Brasil](https://github.com/lspassos1/mapa-da-violencia-brasil)** — a near-real-time radar combining georeferenced shootings, an OSINT news layer, and an anomaly view for official statistics. The project keeps reported data and indications separate. Next.js · TypeScript · MapLibre · Supabase. AGPL-3.0.
 
 ---
 
 ### 🛠 Stack
 
-TypeScript, Next.js, React, Node.js, Protocol Buffers / typed RPC, PostgreSQL / Supabase, MapLibre GL · deck.gl, Tailwind CSS, Python (data/ETL), Docker, Vercel.
+TypeScript, Next.js, React, Rust, Node.js, PostgreSQL / Supabase, MapLibre GL, Tailwind CSS, Python (data/ETL), Docker, Vercel.
 
 ---
 

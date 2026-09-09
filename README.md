@@ -4,7 +4,7 @@
 
 ### application security · public-data maps · OSINT · on-device AI
 
-[Mapa do Crime Portugal](https://github.com/lspassos1/mapa-do-crime-portugal) · [Mapa da Violência Brasil](https://mapa-da-violencia-brasil.vercel.app) · [xybrid](https://github.com/xybrid-ai/xybrid)
+[Mapa do Crime Portugal](https://github.com/lspassos1/mapa-do-crime-portugal) · [Mapa da Violência Brasil](https://mapa-da-violencia-brasil.vercel.app) · [WorldMonitor](https://github.com/koala73/worldmonitor) · [xybrid](https://github.com/xybrid-ai/xybrid)
 
 </div>
 
@@ -29,6 +29,8 @@ The common thread is simple: take data that is difficult to use, make it clearer
 
 ### 🌐 Open source
 
+I have also contributed to [WorldMonitor](https://github.com/koala73/worldmonitor), an open-source intelligence dashboard. My work there has included the Resilience dimension, country-level scoring, a map-based deep-dive view, and security hardening across the gateway and frontend.
+
 I contribute to [xybrid](https://github.com/xybrid-ai/xybrid), an open-source Rust toolkit for running LLMs and other models locally. I have been helping with the native runtime and the Swift, Kotlin, Flutter, and Unity edges around it.
 
 ---
@@ -48,6 +50,7 @@ TypeScript, Next.js, React, Rust, Node.js, PostgreSQL / Supabase, MapLibre GL, T
 ---
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=lspassos1&show_icons=true&include_all_commits=true&rank_icon=percentile&show=reviews,prs_merged&theme=github_dark&hide_border=true&bg_color=0D1117&text_color=C9D1D9&icon_color=58A6FF" width="48%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lspassos1&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF&langs_count=8" width="48%" alt="Top languages" />
+<a href="https://github.com/lspassos1?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lspassos1&theme=github_dark" width="100%" alt="GitHub activity" /></a>
+<a href="https://github.com/lspassos1?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lspassos1&theme=github_dark" width="48%" alt="Languages by repository" /></a>
+<a href="https://github.com/lspassos1?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lspassos1&theme=github_dark" width="48%" alt="Languages by commits" /></a>
 </div>

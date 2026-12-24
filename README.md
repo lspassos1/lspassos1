@@ -13,7 +13,7 @@ Real-time global intelligence dashboard. More than 40 of my contributions are in
 
 - Security hardening: server-side request forgery, authentication, payments and dependencies
 - Country resilience scoring, from data ingestion to the map layer
-- Typed RPC services with Protocol Buffers
+- Initial work on migrating 17 services to typed RPC with Protocol Buffers, later carried forward by the maintainer
 - Data feeds, caching and Telegram monitoring
 
 ### [xybrid](https://github.com/xybrid-ai/xybrid) · Contributor

@@ -1,56 +1,60 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Lucas Passos. Application security, geospatial data, on-device AI.">
+</picture>
 
-# Lucas Passos
+Software developer working on application security, data platforms and on-device AI. Collaborator on **World Monitor** and contributor to **xybrid**.
 
-### application security · public-data maps · OSINT · on-device AI
+## Open source
 
-[Mapa do Crime Portugal](https://github.com/lspassos1/mapa-do-crime-portugal) · [Mapa da Violência Brasil](https://mapa-da-violencia-brasil.vercel.app) · [WorldMonitor](https://github.com/koala73/worldmonitor) · [xybrid](https://github.com/xybrid-ai/xybrid)
+### [World Monitor](https://github.com/koala73/worldmonitor) · Collaborator
 
-</div>
+Real-time global intelligence dashboard. More than 40 of my contributions are in the main codebase, across security, backend services and maps:
 
----
+- Security hardening: server-side request forgery, authentication, payments and dependencies
+- Country resilience scoring, from data ingestion to the map layer
+- Typed RPC services with Protocol Buffers
+- Data feeds, caching and Telegram monitoring
 
-### 👋 Overview
+### [xybrid](https://github.com/xybrid-ai/xybrid) · Contributor
 
-I like building practical things around public data, maps, and software security. My recent work has been split between two projects: making crime data easier to explore without hiding its limitations, and contributing to an open-source toolkit for running AI on devices.
+Rust toolkit for running AI models on the device. I work on the native layer:
 
-The common thread is simple: take data that is difficult to use, make it clearer, and be honest about what it can — and cannot — say.
+- Core ML inference on Apple platforms
+- Token streaming in Swift
+- Android and Kotlin packaging
+- Model cache management
 
----
+## Projects
 
-### 🧭 Specialties
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/lspassos1/mapa-da-violencia-brasil"><img src="assets/brazil.jpg" width="100%" alt="Map of Brazil by state, from the official statistics view"></a>
 
-- **Application security** — hardening web applications, APIs, and data pipelines.
-- **Full-stack development** — TypeScript, Rust, data processing, and the interfaces around them.
-- **Maps and data visualization** — MapLibre, geospatial data, and interactive ways to inspect a dataset.
-- **Public-data and OSINT workflows** — bringing different sources together while keeping their provenance visible.
+**[Mapa da Violência Brasil](https://github.com/lspassos1/mapa-da-violencia-brasil)**
 
----
+Shooting reports, news signals and official homicide data for Brazil, on one map.
 
-### 🌐 Open source
+`Next.js` `PostgreSQL` `MapLibre` `Python`
 
-I contributed to [WorldMonitor](https://github.com/koala73/worldmonitor), an open-source intelligence dashboard. My work there has included the Resilience dimension, country-level scoring, a map-based deep-dive view, and security hardening across the gateway and frontend.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/lspassos1/mapa-do-crime-portugal"><img src="assets/portugal.svg" width="100%" alt="Map of mainland Portugal by municipality: domestic violence reports per 1,000 residents in 2025"></a>
 
-I have also contribute to [xybrid](https://github.com/xybrid-ai/xybrid), an open-source Rust toolkit for running LLMs and other models locally. I have been helping with the native runtime and the Swift, Kotlin, Flutter, and Unity edges around it.
+**[Mapa do Crime Portugal](https://github.com/lspassos1/mapa-do-crime-portugal)**
 
----
+Five years of recorded crime across all 308 Portuguese municipalities.
 
-### 📌 Current work
+`Next.js` `TypeScript` `Python` `Open data`
 
-**[Mapa do Crime Portugal](https://github.com/lspassos1/mapa-do-crime-portugal)** — a map of recorded crime by municipality, built from official INE/DGPJ data. It focuses on domestic violence and makes an important distinction explicit: recorded crime is not the same thing as all crime. Next.js · TypeScript · MapLibre. AGPL-3.0.
+</td>
+</tr>
+</table>
 
-**[Mapa da Violência Brasil](https://github.com/lspassos1/mapa-da-violencia-brasil)** — a near-real-time radar combining georeferenced shootings, an OSINT news layer, and an anomaly view for official statistics. The project keeps reported data and indications separate. Next.js · TypeScript · MapLibre · Supabase. AGPL-3.0.
+## Stack
 
----
-
-### 🛠 Stack
-
-TypeScript, Next.js, React, Rust, Node.js, PostgreSQL / Supabase, MapLibre GL, Tailwind CSS, Python (data/ETL), Docker, Vercel.
-
----
-
-<div align="center">
-<a href="https://github.com/lspassos1?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lspassos1&theme=github_dark" width="100%" alt="GitHub activity" /></a>
-<a href="https://github.com/lspassos1?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lspassos1&theme=github_dark" width="48%" alt="Languages by repository" /></a>
-<a href="https://github.com/lspassos1?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lspassos1&theme=github_dark" width="48%" alt="Languages by commits" /></a>
-</div>
+**Languages:** TypeScript, Rust, Python, SQL<br>
+**Web:** Next.js, React, Node.js, Tailwind CSS<br>
+**Data and maps:** PostgreSQL, Supabase, Redis, MapLibre GL, deck.gl<br>
+**Delivery:** Docker, GitHub Actions, Vercel, Playwright

@@ -9,7 +9,7 @@ Software developer working on application security, data platforms and on-device
 
 ### [World Monitor](https://github.com/koala73/worldmonitor) · Collaborator
 
-Real-time global intelligence dashboard. More than 40 of my contributions are in the main codebase, across security, backend services and maps:
+Real-time global intelligence dashboard. More than 40 of my contributions are in the main codebase, with over 18,000 lines changed across security, backend services and maps:
 
 - Security hardening: server-side request forgery, authentication, payments and dependencies
 - Country resilience scoring, from data ingestion to the map layer

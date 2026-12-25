@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Lucas Passos. Application security, geospatial data, on-device AI.">
 </picture>
 
-Software developer working on application security, data platforms and on-device AI. Collaborator on **World Monitor** and contributor to **xybrid**.
+Working on application security, data platforms and on-device AI. Collaborator on **World Monitor** and contributor to **xybrid**.
 
 ## Open source
 
